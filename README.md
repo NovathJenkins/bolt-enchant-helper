@@ -15,11 +15,11 @@ A standalone RuneLite plugin that adds native-style rune requirements beneath th
 
 Supports all ten regular and dragon gem families, plus diamond and onyx ascension bolts. See [mechanics and sources](docs/mechanics.md).
 
-## Try it
+## Installation
 
-On this Windows computer, double-click **Launch Bolt Enchant Helper.cmd**. It uses the Java runtime supplied with RuneLite and starts the included development client. Enable **Bolt Enchant Helper** in that client's plugin settings, then hover Crossbow Bolt Enchantments with unenchanted tipped bolts in your inventory.
+Plugin Hub submission is pending review. Once approved, search **Bolt Enchant Helper** in RuneLite's Plugin Hub and install it there.
 
-This is a local development plugin, not a published Plugin Hub entry. Copying the small plugin JAR into a normal RuneLite installation does not install it. The included launcher loads it in a separate RuneLite client process.
+Until then, build from source using the instructions below and run the development client. Enable **Bolt Enchant Helper** in that client's plugin settings, then hover Crossbow Bolt Enchantments with unenchanted tipped bolts in your inventory. Copying a JAR into a normal RuneLite installation does not install the plugin.
 
 If you use a Jagex Account, follow RuneLite's [development client login instructions](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts). No account credentials are bundled here.
 
@@ -38,7 +38,7 @@ The default dependency is RuneLite `latest.release`. For the version used for th
 .\gradlew.bat -PruneLiteVersion=1.13.9 test shadowJar
 ```
 
-The development launcher is `build/libs/bolt-enchant-helper-0.1.0-all.jar`. The source project has its own Git repository and Java package; it has no RuneForge dependency.
+The development launcher is `build/libs/bolt-enchant-helper-0.1.0-all.jar`. After building, Windows users can also double-click **Launch Bolt Enchant Helper.cmd**; it uses the Java runtime supplied with RuneLite. The source project and Java package are standalone.
 
 ## In-game acceptance checks
 
@@ -49,6 +49,6 @@ The development launcher is `build/libs/bolt-enchant-helper-0.1.0-all.jar`. The 
 5. Enable Show all enchantments: the appended list should contain exactly ten regular bolt icons. Scroll while hovering the spell to see the bottom entries.
 6. Check an empty inventory, resize modes, RuneLite spell reordering, another spell's tooltip, and disabling the plugin while hovering.
 
-Initial validation on 2026-12-01: **28 tests passed** against RuneLite **1.13.9**; both JARs built successfully. The packaged launcher also passed a `--help` smoke check using the installed RuneLite Java 11 runtime.
+Initial validation on 2026-12-01: **28 tests passed** against RuneLite **1.13.9**; both JARs built successfully. The packaged launcher also passed a `--help` smoke check using the installed RuneLite Java 11 runtime. The user subsequently tested the development client in game and reported that it was working well.
 
-Automated tests cover the data, inventory selection, rune-query integration, and tooltip state/layout. Actual appearance and live pouch/staff behavior still require the in-game checks above; unit tests cannot substitute for a logged-in game test.
+Automated tests cover the data, inventory selection, rune-query integration, and tooltip state/layout. The user report confirms basic in-game behavior; it does not establish that every pouch, equipment, resize, or scrolling scenario above has been exercised.
