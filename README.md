@@ -1,5 +1,7 @@
 # Bolt Enchant Helper
 
+![Enchant Crossbow Bolt spell icon](icon.png)
+
 A standalone RuneLite plugin that adds native-style rune requirements beneath the **Crossbow Bolt Enchantments** spell tooltip on the standard spellbook.
 
 ## Behavior
@@ -17,11 +19,11 @@ Supports all ten regular and dragon gem families, plus diamond and onyx ascensio
 
 ## Installation
 
-Plugin Hub submission is pending review. Once approved, search **Bolt Enchant Helper** in RuneLite's Plugin Hub and install it there.
+Search **Bolt Enchant Helper** in RuneLite's Plugin Hub and install it there. The initial submission was [approved and merged](https://github.com/runelite/plugin-hub/pull/21687).
 
-Until then, build from source using the instructions below and run the development client. Enable **Bolt Enchant Helper** in that client's plugin settings, then hover Crossbow Bolt Enchantments with unenchanted tipped bolts in your inventory. Copying a JAR into a normal RuneLite installation does not install the plugin.
+Enable **Bolt Enchant Helper** in the plugin settings, then hover Crossbow Bolt Enchantments with unenchanted tipped bolts in your inventory. For development, use the build instructions below. Copying a JAR into a normal RuneLite installation does not install the plugin.
 
-If you use a Jagex Account, follow RuneLite's [development client login instructions](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts). No account credentials are bundled here.
+For development client login with a Jagex Account, follow RuneLite's [instructions](https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts). No account credentials are bundled here.
 
 ## Build from source
 
@@ -52,3 +54,5 @@ The development launcher is `build/libs/bolt-enchant-helper-0.1.0-all.jar`. Afte
 Initial validation on 2026-12-01: **28 tests passed** against RuneLite **1.13.9**; both JARs built successfully. The packaged launcher also passed a `--help` smoke check using the installed RuneLite Java 11 runtime. The user subsequently tested the development client in game and reported that it was working well.
 
 Automated tests cover the data, inventory selection, rune-query integration, and tooltip state/layout. The user report confirms basic in-game behavior; it does not establish that every pouch, equipment, resize, or scrolling scenario above has been exercised.
+
+The listing icon is the original Enchant Crossbow Bolt spell sprite (game cache sprite 358), exported at its native 24×24 size with transparency. RuneScape artwork is © Jagex Ltd; the repository's BSD license applies to the plugin code.
